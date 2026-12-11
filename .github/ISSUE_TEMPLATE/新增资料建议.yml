@@ -1,0 +1,67 @@
+name: 新增资料建议
+description: 建议仓库收录某份资料，或提出想补的内容方向
+title: "[建议] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        不一定非要你自己做完再提 —— 先说「缺什么」也很有价值。
+
+  - type: input
+    id: name
+    attributes:
+      label: 资料名称
+      placeholder: 例如：高中英语作文万能句式整理
+    validations:
+      required: true
+
+  - type: dropdown
+    id: subject
+    attributes:
+      label: 学科
+      options:
+        - 语文
+        - 数学
+        - 英语
+        - 物理
+        - 化学
+        - 生物
+        - 政治
+        - 历史
+        - 地理
+        - 信息技术
+        - 真题
+        - 学习方法
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么建议收录
+      description: 它解决了什么问题？适合哪个年级、哪种基础的同学？
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: 资料来源与授权
+      description: 是自己做的？还是公开可转载的？如果是别人做的，是否取得同意？
+      placeholder: 我自己整理 / 学校老师公开分享，已征得同意 / 网上公开资料，链接见下
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 授权确认
+      options:
+        - label: 我确认这份资料可以以 CC BY 4.0 协议公开，不侵犯他人权利
+          required: true
+
+  - type: input
+    id: who
+    attributes:
+      label: 你的称呼（可选）

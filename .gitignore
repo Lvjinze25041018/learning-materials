@@ -1,0 +1,25 @@
+# Windows 系统生成文件
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Office 临时锁文件
+~$*
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.log
+
+# 压缩包与镜像（按需删掉这几行）
+# *.zip
+# *.7z

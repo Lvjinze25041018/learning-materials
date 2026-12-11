@@ -1,0 +1,44 @@
+name: 资料纠错
+description: 报告某份资料里的错误、失效链接、重复内容或版权问题
+title: "[纠错] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        谢谢帮忙纠错。请尽量说清楚是哪一份、错在哪里，方便直接修。
+
+  - type: input
+    id: where
+    attributes:
+      label: 哪份资料
+      description: 填仓库里的路径或网页链接
+      placeholder: 资料/数学/笔记-数学-函数与导数-2026届.md
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 问题类型
+      options:
+        - 内容错误（写错了 / 算错了）
+        - 链接失效
+        - 重复资料
+        - 排版或格式问题
+        - 版权问题（需要删除）
+    validations:
+      required: true
+
+  - type: textarea
+    id: detail
+    attributes:
+      label: 具体说明
+      description: 错在哪一段？正确的应该是什么？有依据更好。
+    validations:
+      required: true
+
+  - type: input
+    id: who
+    attributes:
+      label: 你的称呼（可选）
+      placeholder: 想署名就写，不想就留空
